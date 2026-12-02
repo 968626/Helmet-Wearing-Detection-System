@@ -1,5 +1,5 @@
 # 安全帽佩戴检测系统
-# 源码获取： https://mbd.pub/o/bread/YZaWl55raw==
+# 源码获取： https://m.tb.cn/h.jI34XnG?tk=b2gD6RjDJra MF278 
 
 基于 **YOLOv8 + CustomTkinter** 的桌面端安全帽检测平台，面向工地、厂区等场景，提供从数据训练、模型评估到实时检测、违规抓拍的完整闭环。
 
